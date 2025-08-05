@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>전자담배 마감 정리</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sidebar">
+    <h2>카테고리</h2>
+    <div class="category-input-wrapper">
+      <input id="categoryInput" placeholder="카테고리 추가" />
+      <button onclick="addCategory()">추가</button>
+    </div>
+    <div id="categoryList"></div>
+  </div>
+
+  <div class="main">
+    <div class="add-section">
+      <h2 id="currentCategory">카테고리를 선택해주세요</h2>
+      <input id="itemInput" placeholder="항목 추가" disabled />
+      <button onclick="addItem()">항목 추가</button>
+    </div>
+    <div id="itemList"></div>
+    <button class="complete" onclick="showSummary()">정리 완료</button>
+    <div id="output" class="output"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

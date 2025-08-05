@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  display: flex;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== 네비게이션 바 ===== */
+.sidebar {
+  width: 250px;
+  background-color: #2C3E50;
+  color: white;
+  padding: 20px;
+  box-sizing: border-box;
+  height: 100vh;
+}
+
+.sidebar h2 {
+  margin-top: 0;
+}
+
+.category-input-wrapper {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 6px 12px;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.category-btn {
+  background: #34495E;
+  color: white;
+  border: none;
+  width: 100%;
+  text-align: left;
+  padding: 8px;
+  margin-top: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.category-btn:hover {
+  background: #3F5872;
+}
+
+.delete-category {
+  background: #e74c3c;
+  color: white;
+  margin-left: 10px;
+  padding: 4px 8px;
+}
+
+/* ===== 메인 작업 공간 ===== */
+.main {
+  flex: 1;
+  padding: 30px;
+  background-color: #ECF0F1;
+}
+
+.add-section {
+  margin-bottom: 30px;
+  display: flex;
+  gap: 10px;
+}
+
+.add-section input {
+  flex: 1;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.item-name {
+  font-size: 16px;
+  margin-right: 10px;
+}
+
+.item-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.middle-controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.output {
+  white-space: pre-wrap;
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-top: 20px;
+}
+
+.complete {
+  margin-top: 20px;
+  background: #27AE60;
+  color: white;
+  padding: 10px 20px;
+}
